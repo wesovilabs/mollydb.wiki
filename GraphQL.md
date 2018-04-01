@@ -1,5 +1,3 @@
-## GraphQL
-
 MollyDB provides a GraphQL API that can be consumed easily
 
 ### Types
