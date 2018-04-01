@@ -7,7 +7,7 @@ Types managed by GraphQL API are the below
 ### Storage
 A mollyDB storage.
 
-**Fields**
+*Fields*
 - **documents**: The list of documents that belong to this storage
 - **len**: The number of documents in the storage
 - **name**: The name of a storage
@@ -15,7 +15,7 @@ A mollyDB storage.
 ### Document
 A mollyDB document.
 
-**Fields**
+*Fields*
 - **name**: The name of the document. 
 - **len**: The number of properties in the document.
 - **properties**: List of properties of the document
@@ -23,14 +23,14 @@ A mollyDB document.
 ### Property
 Document content
 
-**Fields**:
+*Fields*:
 - **key**: The key of the property
 - **path**: The path of the property
 - **value**: The value of the property
 
 ## Queries
 
-**storages(name: String = "any"): [Storage]** 
+**storageList(name: String = "any"): [Storage]** 
 
 This query allow us to deep  from the root of the mollyDB system until a 
 Property definition.
@@ -40,7 +40,7 @@ Property definition.
 **request**
 ```graphql
 query StorageQuery {
-  storages { # optional filter name
+  storageList { # optional filter name
     name
     len
 	documents(name: "mongodb") { # optional filter name
@@ -59,7 +59,7 @@ query StorageQuery {
 ```json
 {
   "data": {
-    "storages": [
+    "storageList": [
       {
         "documents": [],
         "len": 6,
