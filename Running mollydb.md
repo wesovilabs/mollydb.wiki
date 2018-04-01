@@ -11,11 +11,9 @@
 
         git checkout <mollydb.tag>
         
-- Run any of the following command: 
+- Run the following command: 
     
-        make run
-or 
-        make docker-run 
+        make run 
  
 
 
