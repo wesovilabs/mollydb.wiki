@@ -1,0 +1,1 @@
+![mollydb][assets/architecture-overview.png]
