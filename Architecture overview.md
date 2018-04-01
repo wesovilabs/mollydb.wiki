@@ -34,7 +34,7 @@ Obviously, only documents in a  registered storage will be  explored.
      port: 7000
      address: 0.0.0.0
    log:
-     level: ${mollydb://ms/global?key=log.level}:DEBUG
+     level: DEBUG
    services:
      accounts:
        address: localhost:7001
