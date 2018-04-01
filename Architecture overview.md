@@ -58,3 +58,53 @@ A clear scenario is showed below
 ![mollydb](assets/architecture-overview.png)
 
 
+## Registering a storage
+
+Once mollydb is up and running we must proceed to **register a storage** in the
+ system. We can do it by making use of the provided **GraphQL API**.
+ 
+```bash
+curl -XPOST http://localhost:9090/graphql \
+  -H 'Content-Type: application/graphql' \
+  -d 'mutation registerI18nDirectory { register(path:"resources/data/i18n",  
+        name:"i18n"){ name len documents { name } } }' \
+```
+
+Once the storage is registered in mollydb, a daemon will be launch 
+and it will monitor documents in the storage. In case of a new documentis 
+created mollydb will be updated. The same occurs when a file is deleted 
+or a file is modified. 
+
+## Creating a hook
+
+Mollydb provide you a way yo avoid being making connections every now and 
+then if you need to be informed whena  property is changed.
+
+To do this we can make use of the **hooks**. So far, only Rest hooks are 
+supported. Yo will create a hook by setting the **property path** you want
+ to listen and the url and verb that will be invoked when the property changed.
+
+**RestHook** 
+ 
+```bash
+curl -XPOST http://localhost:9090/graphql \
+  -H 'Content-Type: application/graphql' \
+  -d 'mutation databasePortHook { propertyRestHook(uri: 
+  "http://localhost:3000/properties/mongodb-port", verb: "PUT", path: 
+  "mollydb://db/mongodb?key=database.port") }' 
+```
+
+*What does the above code means?*
+
+When the poperty database.port in document mongodb (that belongs to the 
+registered storage db) changes, then mollydb will make the next request **PUT 
+http://localhost:3000/properties/mongodb-port** with the 
+below body
+
+```json
+{
+    "path": "mollydb://db/mongodb?key=database.port",
+    "key": "database.port",
+    "value": 27030 
+}
+```
