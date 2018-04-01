@@ -219,7 +219,7 @@ mutation registerI18nDirectory {
 The purpose of this mutation is hook property and be notified when these have
  changed
 
-*Sample**
+*Sample*
 
 **request**
 ```graphql
