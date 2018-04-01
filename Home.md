@@ -14,7 +14,7 @@ Welcome to the mollydb wiki!
 
 [The road map](https://github.com/wesovilabs/mollydb/wiki/The-road-map)
 
-[Bugs](https://github.com/wesovilabs/mollydb/wiki/Bugs)
+[Contributing](https://github.com/wesovilabs/mollydb/wiki/Contributing)
 
 ---
 *Suggestions and feedback will be more than welcome!*
