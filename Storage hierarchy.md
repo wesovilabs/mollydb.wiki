@@ -1,5 +1,3 @@
-## Storage hierarchy
-
 ### Storage
 A storage can be defined as a place where documents are hosted. 
 So far, only local directories are supported but in the near future other 
