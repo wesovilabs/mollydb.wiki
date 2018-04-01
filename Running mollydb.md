@@ -5,16 +5,21 @@
 
 - Clone the repository into your local machine: 
 
-        git clone https://github.com/wesovilabs/mollydb.git
-        
+```shell
+    git clone https://github.com/wesovilabs/mollydb.git
+```
+    
 - Checkout the chosen tag.
 
-        git checkout <mollydb.tag>
-        
-- Run the following command: 
+```shell
+    git checkout <mollydb.tag>
+```
     
-        make run 
+- Run the following command: 
 
+```shell    
+    make run 
+```
 
 ### Docker
 
