@@ -6,9 +6,9 @@ Welcome to the mollydb wiki!
 
 [Running mollydb](https://github.com/wesovilabs/mollydb/wiki/Running-mollydb)
 
-[Storage Hierarchy](https://github.com/wesovilabs/mollydb/wiki/Storage-hierarchy)
-
 [GraphQL](https://github.com/wesovilabs/mollydb/wiki/GraphQL)
+
+[Playing with graphql](https://github.com/wesovilabs/mollydb/wiki/Playing-with-graphql)
 
 [Changelog](https://github.com/wesovilabs/mollydb/wiki/CHANGELOG)
 
@@ -16,7 +16,7 @@ Welcome to the mollydb wiki!
 
 [Contributing](https://github.com/wesovilabs/mollydb/wiki/Contributing)
 
----
+
 *Suggestions and feedback will be more than welcome!*
 
 **developer@wesovilabs.com**
