@@ -1,7 +1,6 @@
 Welcome to the mollydb wiki!
 
-
-Below the list of links:
+**Have a look at the below**
 
 [Architecture overview](https://github.com/wesovilabs/mollydb/wiki/Architecture-overview)
 
@@ -18,6 +17,6 @@ Below the list of links:
 [Bugs](https://github.com/wesovilabs/mollydb/wiki/Bugs)
 
 
-Please suggestions and feedback will be more than welcome!
+*Please suggestions and feedback will be more than welcome!*
 
 **developer@wesovilabs.com**
