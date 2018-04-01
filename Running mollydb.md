@@ -26,7 +26,7 @@ To get the latest version you can do it by running the below commands
     
 In case of you prefer make use of a specific version of mollydb you just need
  to set the version: 
-```shell
+```bash
     export MOLLYDB_VERSION=<version>
     docker pull wesovilabs/mollydb:$MOLLYDB_VERSION
     docker run wesovilabs/mollydb:$MOLLYDB_VERSION
