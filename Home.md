@@ -1,1 +1,23 @@
 Welcome to the mollydb wiki!
+
+
+Below the list of links:
+
+[Architecture overview](https://github.com/wesovilabs/mollydb/wiki/Architecture-overview)
+
+[Running mollydb](https://github.com/wesovilabs/mollydb/wiki/Running-mollydb)
+
+[Storage Hierarchy](https://github.com/wesovilabs/mollydb/wiki/Storage-hierarchy)
+
+[GraphQL](https://github.com/wesovilabs/mollydb/wiki/GraphQL)
+
+[Changelog](https://github.com/wesovilabs/mollydb/wiki/CHANGELOG)
+
+[The road map](https://github.com/wesovilabs/mollydb/wiki/The-road-map)
+
+[Bugs](https://github.com/wesovilabs/mollydb/wiki/Bugs)
+
+
+Please suggestions and feedback will be more than welcome!
+
+**developer@wesovilabs.com**
