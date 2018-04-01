@@ -1,10 +1,10 @@
 MollyDB provides a GraphQL API that can be consumed easily
 
-### Types
+## Types
 
 Types managed by GraphQL API are the below
 
-#### Storage
+### Storage
 A mollyDB storage.
 
 **Fields**
@@ -12,7 +12,7 @@ A mollyDB storage.
 - **len**: The number of documents in the storage
 - **name**: The name of a storage
 
-#### Document
+### Document
 A mollyDB document.
 
 **Fields**
@@ -20,7 +20,7 @@ A mollyDB document.
 - **len**: The number of properties in the document.
 - **properties**: List of properties of the document
 
-#### Property
+### Property
 Document content
 
 **Fields**:
@@ -28,6 +28,6 @@ Document content
 - **path**: The path of the property
 - **value**: The value of the property
 
-### Queries
+## Queries
 
-### Mutations
+## Mutations
