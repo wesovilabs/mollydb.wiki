@@ -1,7 +1,7 @@
-### Download executables
+## Download executables
 
 
-### From the code
+## From the code
 
 - Clone the repository into your local machine: 
 
@@ -21,7 +21,7 @@
     make run 
 ```
 
-### Docker
+## Docker
 
 Docker images are published as far as a new tag on master branch are created. 
 To get the latest version you can do it by running the below commands
