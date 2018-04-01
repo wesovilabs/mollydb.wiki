@@ -16,7 +16,7 @@ Welcome to the mollydb wiki!
 
 [Bugs](https://github.com/wesovilabs/mollydb/wiki/Bugs)
 
-
-*Please suggestions and feedback will be more than welcome!*
+---
+*Suggestions and feedback will be more than welcome!*
 
 **developer@wesovilabs.com**
