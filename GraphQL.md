@@ -187,3 +187,56 @@ query PropertyPath {
 ```
 
 ## Mutations
+
+**register(name: String!path: String!): Storage**
+
+The purpose of this mutation is registering a new storage into mollyDB
+
+*Sample**
+
+**request**
+```graphql
+mutation registerI18nDirectory {
+  register(path: "resources/data/i18n", name: "i18n") {
+    name
+  }
+}
+```
+
+**response**
+```json
+{
+  "data": {
+    "register": {
+      "name": "i18n"
+    }
+  }
+}
+```
+
+**propertyRestHook(uri: String! verb: String! path: String!): String**
+
+The purpose of this mutation is hook property and be notified when these have
+ changed
+
+*Sample**
+
+**request**
+```graphql
+mutation AddHook {
+  propertyRestHook(
+    uri: "http://localhost:3000/properties/mongodb-port", 
+    verb: "PUT", 
+    path: "mollydb://db/mongodb?key=database.port"
+  )
+}
+```
+
+**response**
+```json
+{
+  "data": {
+    "propertyRestHook": "property hooked"
+  }
+}
+```
